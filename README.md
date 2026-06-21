@@ -2,8 +2,6 @@
 
 💻 Desenvolvedora Back-end em formação
 
-☁️ AWS Certified Cloud Practitioner
-
 🎓 Estudante de Análise e Desenvolvimento de Sistemas
 
 🚀 Interessada em desenvolvimento de software, arquitetura de sistemas, computação em nuvem.
