@@ -6,17 +6,17 @@
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas
 
-🚀 Interessada em desenvolvimento de software, arquitetura de sistemas, computação em nuvem e tecnologias orientadas por dados.
+🚀 Interessada em desenvolvimento de software, arquitetura de sistemas, computação em nuvem.
 
 ---
 
 ## Sobre Mim
 
-Atualmente atuo como Estagiária de Desenvolvimento Back-end na Serasa Experian, contribuindo para o desenvolvimento e manutenção de APIs e serviços utilizando PHP, MySQL e Docker em ambiente ágil.
+Atualmente trabalho como Estagiária de Desenvolvimento Back-end na Serasa Experian, contribuindo para o desenvolvimento e manutenção de APIs e serviços utilizando PHP, MySQL e Docker em ambiente ágil.
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e direciono minha carreira para desenvolvimento de software, cloud computing e tecnologias orientadas por dados, buscando aprofundar conhecimentos em arquitetura de sistemas, desenvolvimento de APIs, bancos de dados, Python e serviços AWS.
+Sou estudante de Análise e Desenvolvimento de Sistemas e direciono minha carreira para Desenvolvimento Back-end e Cloud Computing, buscando aprofundar conhecimentos em arquitetura de sistemas, desenvolvimento de APIs, bancos de dados, Java e serviços AWS.
 
-Tenho como objetivo construir soluções escaláveis, seguras e bem estruturadas, aplicando boas práticas de engenharia de software, automação e desenvolvimento moderno, além de acompanhar a evolução de tecnologias relacionadas a dados e Inteligência Artificial.
+Tenho como objetivo construir soluções escaláveis, seguras e bem estruturadas, aplicando boas práticas de engenharia de software, automação e desenvolvimento moderno, além de acompanhar a evolução de tecnologias relacionadas à Inteligência Artificial.
 
 ---
 
@@ -37,19 +37,17 @@ Tenho como objetivo construir soluções escaláveis, seguras e bem estruturadas
 ## Áreas de Interesse
 
 * Desenvolvimento Back-end
-* Engenharia de Dados
 * APIs e Integração de Sistemas
 * Computação em Nuvem (AWS)
 * Arquitetura de Software
+* Sistemas Distribuídos
 * Inteligência Artificial
 
 ---
 
 ## Atualmente Estudando
 
-🐍 Python
-
-🤖 Inteligência Artificial
+☕ Java e Ecossistema Spring
 
 ☁️ AWS (Cloud Computing e Serviços Serverless)
 
@@ -57,27 +55,33 @@ Tenho como objetivo construir soluções escaláveis, seguras e bem estruturadas
 
 🔗 Desenvolvimento de APIs
 
-🐳 Docker
+🤖 Inteligência Artificial
 
 ---
 
 ## Projetos em Destaque
 
+### 📦 AWS Order Management System
+
+Sistema de gerenciamento de pedidos com processamento assíncrono e arquitetura orientada a eventos utilizando Amazon API Gateway, AWS Lambda, SQS FIFO e Standard, EventBridge, DynamoDB, S3, SNS e CloudWatch.
+
+---
+
 ### ☁️ AWS Labs
 
 Coleção de laboratórios práticos envolvendo serviços AWS, identidade e acesso (IAM), segurança, armazenamento e recursos utilizados em ambientes cloud.
 
+---
+
 ### 🎬 Movie Catalog PHP
 
-Aplicação desenvolvida para praticar conceitos de desenvolvimento back-end, organização de código e manipulação de dados utilizando PHP.
+Aplicação desenvolvida para praticar conceitos de desenvolvimento Back-end, organização de código e manipulação de dados utilizando PHP.
+
+---
 
 ### 🧪 Testes Automatizados com PHPUnit
 
 Projetos voltados para testes unitários, mocks, tratamento de exceções e boas práticas de qualidade de software.
-
-### 💳 Análise de Risco de Crédito
-
-Projeto desenvolvido com Python para análise de dados e apoio à tomada de decisão em cenários de crédito.
 
 ---
 
