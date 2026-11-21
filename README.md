@@ -10,15 +10,13 @@
 
 ## Sobre Mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, com experiência em Desenvolvimento Back-end e atuação atual como **Ops Analyst Jr na venda.ai**, trabalhando com operações e otimização de agentes de Inteligência Artificial.
+Sou estudante de Análise e Desenvolvimento de Sistemas, com experiência em Desenvolvimento Back-end e interesse em Inteligência Artificial, análise de dados e desenvolvimento de software.
 
-Na minha trajetória em desenvolvimento de software, adquiri experiência com PHP (Hyperf), MySQL, Docker, APIs REST, testes automatizados e implementação de regras de negócio. Também desenvolvi projetos utilizando Java, Spring Boot e serviços AWS, explorando arquitetura de sistemas, integrações e computação em nuvem.
+Na minha trajetória em tecnologia, adquiri experiência com PHP (Hyperf), MySQL, Docker, APIs REST, testes automatizados e implementação de regras de negócio. Também desenvolvi projetos utilizando Java, Spring Boot e serviços AWS, explorando arquitetura de sistemas, integrações e computação em nuvem.
 
-Atualmente, minha atuação envolve operações com Inteligência Artificial, configuração de regras de negócio, testes e validação de comportamentos dos agentes, análise de conversas, acompanhamento de indicadores de conversão e identificação de oportunidades de melhoria em processos automatizados.
+Tenho direcionado meus estudos para Inteligência Artificial Aplicada e Análise de Dados, aprofundando conhecimentos em Python, análise exploratória, estatística, IA Generativa, agentes inteligentes e avaliação de modelos.
 
-Tenho direcionado meus estudos para **Inteligência Artificial Aplicada e Análise de Dados**, aprofundando conhecimentos em Python, análise exploratória, estatística, IA Generativa, agentes inteligentes e avaliação de modelos.
-
-Sou certificada AWS Certified Cloud Practitioner e busco conectar minha experiência em desenvolvimento de software com dados e inteligência artificial para construir soluções que otimizem processos e gerem valor para os negócios.
+Sou certificada AWS Certified Cloud Practitioner e busco conectar desenvolvimento de software, dados e inteligência artificial na construção de soluções tecnológicas que otimizem processos e gerem valor para os negócios.
 
 ---
 
