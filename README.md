@@ -71,7 +71,7 @@ Agente de Inteligência Artificial voltado para o contexto de Recursos Humanos, 
 
 **Tecnologias:** IA Generativa, RAG, Cohere Embeddings, MySQL, Telegram Bot e n8n.
 
-### ☕ [ElasTech Equipamentos](https://github.com/JuniaBS/elastech-equipamentos)
+### 💻 [ElasTech Equipamentos](https://github.com/JuniaBS/elastech-equipamentos)
 
 Sistema de gestão de empréstimos de equipamentos corporativos, com API REST desenvolvida em Java e Spring Boot, autenticação JWT, JPA, testes automatizados e frontend em React. Projeto publicado no Render.
 
