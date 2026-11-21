@@ -1,10 +1,10 @@
 # Olá, eu sou a Júnia Sousa 👋
 
-🤖 Inteligência Artificial | 📊 Análise de Dados | 💻 Desenvolvimento de Software
+💻 Desenvolvedora Back-end | Em constante evolução em IA e Dados
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas
 
-🚀 Interessada em Inteligência Artificial, análise de dados, automação de processos e desenvolvimento de soluções tecnológicas.
+🚀 Explorando tecnologias, criando soluções e transformando ideias em projetos.
 
 ---
 
