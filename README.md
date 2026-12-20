@@ -1,114 +1,70 @@
-# Olá, eu sou a Júnia Sousa 👋
+<h1 align="center">Olá, eu sou a Júnia Sousa 👋</h1>
 
-💻 Desenvolvedora Back-end | Em constante evolução em IA e Dados
+<p align="center">
+  <b>Desenvolvedora Back-end · Dados & Inteligência Artificial</b><br>
+  Construo APIs e sistemas em nuvem, e uso dados e IA para transformar informação em decisão.
+</p>
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas
+<p align="center">
+  <a href="https://www.linkedin.com/in/SEU-USUARIO/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:junia.sousa@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS Certified Cloud Practitioner">
+</p>
 
-🚀 Explorando tecnologias, criando soluções e transformando ideias em projetos.
+## 👩‍💻 Sobre mim
 
----
+- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas**
+- 💼 Experiência em **back-end** com PHP (Hyperf), MySQL, Docker, APIs REST, testes automatizados e regras de negócio
+- ☁️ Projetos com **Java, Spring Boot e AWS**: arquitetura serverless, orientada a eventos e integrações
+- 🤖 Foco atual em **IA aplicada e dados**: Python, estatística, machine learning, IA generativa, agentes e avaliação de modelos
+- 🎯 Objetivo: conectar **software, dados e IA** em soluções que otimizem processos e gerem valor para o negócio
 
-## Sobre Mim
+## 🛠️ Tecnologias
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, com experiência em Desenvolvimento Back-end e interesse em Inteligência Artificial, análise de dados e desenvolvimento de software.
+**Back-end**<br>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-Na minha trajetória em tecnologia, adquiri experiência com PHP (Hyperf), MySQL, Docker, APIs REST, testes automatizados e implementação de regras de negócio. Também desenvolvi projetos utilizando Java, Spring Boot e serviços AWS, explorando arquitetura de sistemas, integrações e computação em nuvem.
+**Dados & IA**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-Tenho direcionado meus estudos para Inteligência Artificial Aplicada e Análise de Dados, aprofundando conhecimentos em Python, análise exploratória, estatística, IA Generativa, agentes inteligentes e avaliação de modelos.
+**Cloud**<br>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
 
-Sou certificada AWS Certified Cloud Practitioner e busco conectar desenvolvimento de software, dados e inteligência artificial na construção de soluções tecnológicas que otimizem processos e gerem valor para os negócios.
+## 🚀 Projetos em destaque
 
----
+### 📊 Dados & IA
 
-## Tecnologias
+| Projeto | Descrição | Stack |
+|:--|:--|:--|
+| [**Análise de Turnover**](https://github.com/JuniaBS/turnover-analysis) | Fatores associados à saída de 1.470 colaboradores, com testes estatísticos, regressão logística e modelo preditivo de risco (AUC 0,81) | Python, Pandas, SciPy, scikit-learn |
+| [**Banco Elas: Sistema Antifraude**](https://github.com/JuniaBS/detector-fraudes-banco-elas) | Banco digital com API em Java/Spring que detecta golpes com machine learning e tem assistente virtual com IA | Java, Spring AI, Python, scikit-learn |
+| [**Análise de Detecção de Fraudes**](https://github.com/JuniaBS/analise-detector-fraudes-banco-elas) | Classificação supervisionada para identificar transações bancárias suspeitas | Python, scikit-learn, Jupyter |
+| [**HR AI Agent (RAG)**](https://github.com/JuniaBS/hr-ai-agent-rag) | Agente de IA para RH com Retrieval-Augmented Generation, integrado ao Telegram | RAG, Cohere Embeddings, MySQL, n8n |
 
-![Tecnologias](https://skillicons.dev/icons?i=java,php,python,mysql,docker,git,aws)
+### ⚙️ Back-end & Cloud
 
----
+| Projeto | Descrição | Stack |
+|:--|:--|:--|
+| [**ElasTech Equipamentos**](https://github.com/JuniaBS/elastech-equipamentos) | Gestão de empréstimos de equipamentos corporativos, com API REST, autenticação JWT e testes; publicado no Render | Java, Spring Boot, JPA, React |
+| [**AWS Order Management**](https://github.com/JuniaBS/aws-order-management-system) | Gerenciamento de pedidos com processamento assíncrono e arquitetura orientada a eventos | API Gateway, Lambda, SQS, EventBridge, DynamoDB |
 
-## Certificações
+## 📚 Estudando agora
 
-🏆 **AWS Certified Cloud Practitioner**
-
----
-
-## Áreas de Interesse
-
-- Inteligência Artificial Aplicada
-- IA Generativa e Agentes Inteligentes
-- Análise de Dados e Business Intelligence
-- Machine Learning
-- Avaliação e Otimização de Soluções com IA
-- Automação de Processos
-- Desenvolvimento Back-end
-- Computação em Nuvem (AWS)
-
----
-
-## Atualmente Estudando
-
-🤖 Inteligência Artificial Generativa e Agentes de IA
-
-📊 Análise de Dados, Estatística e Indicadores
-
-🐍 Python para Análise de Dados (Pandas e NumPy)
-
-🧠 Machine Learning e Avaliação de Modelos
-
-🔎 SQL e Análise Exploratória de Dados
-
-☕ Java e Desenvolvimento de Aplicações
-
-☁️ AWS e Computação em Nuvem
-
----
-
-## Projetos em Destaque
-
-### 🤖 [HR AI Agent RAG](https://github.com/JuniaBS/hr-ai-agent-rag)
-
-Agente de Inteligência Artificial voltado para o contexto de Recursos Humanos, utilizando arquitetura RAG (Retrieval-Augmented Generation), Cohere Embeddings, MySQL, Telegram Bot e fluxos de automação com n8n.
-
-**Tecnologias:** IA Generativa, RAG, Cohere Embeddings, MySQL, Telegram Bot e n8n.
-
-### 💻 [ElasTech Equipamentos](https://github.com/JuniaBS/elastech-equipamentos)
-
-Sistema de gestão de empréstimos de equipamentos corporativos, com API REST desenvolvida em Java e Spring Boot, autenticação JWT, JPA, testes automatizados e frontend em React. Projeto publicado no Render.
-
-**Tecnologias:** Java, Spring Boot, JWT, JPA, React e testes automatizados.
-
-### 📦 [AWS Order Management System](https://github.com/JuniaBS/aws-order-management-system)
-
-Sistema de gerenciamento de pedidos com processamento assíncrono e arquitetura orientada a eventos. Utiliza Amazon API Gateway, AWS Lambda, SQS FIFO e Standard, EventBridge, DynamoDB, S3, SNS e CloudWatch.
-
-**Tecnologias:** AWS, Serverless, Event-Driven Architecture e DynamoDB.
-
-### ☁️ [AWS Labs](https://github.com/JuniaBS/aws-labs)
-
-Coleção de laboratórios práticos envolvendo serviços AWS, segurança, gerenciamento de identidades e acessos (IAM), armazenamento e recursos aplicados ao desenvolvimento Back-end e à computação em nuvem.
-
-**Tecnologias:** AWS, IAM, Cloud Computing e segurança.
-
-### 🍔 [Sistema Restaurante](https://github.com/JuniaBS/SistemaRestaurante)
-
-Sistema de gerenciamento de restaurante desenvolvido em Java, com funcionalidades de cardápio, gerenciamento de pedidos e personalização de produtos. Projeto que explora orientação a objetos, interfaces, padrões de projeto e organização de código.
-
-**Tecnologias:** Java, Programação Orientada a Objetos e padrões de projeto.
-
-### 🐾 [PetShop ElasTech Java](https://github.com/JuniaBS/PetShop-elastech-java)
-
-Projeto PetShop desenvolvido durante o bootcamp ElasTech Java, com aplicação prática dos fundamentos da linguagem e desenvolvimento orientado a objetos.
-
-**Tecnologia:** Java.
+🤖 IA Generativa e Agentes · 🧠 Machine Learning e Avaliação de Modelos · 📊 Estatística e Indicadores · 🔎 SQL
 
 ---
 
-## Conecte-se Comigo
+<p align="center"><i>Sempre aberta a aprender, compartilhar conhecimento e construir soluções que gerem impacto.</i></p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-J%C3%9ANIA%20SOUSA-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junia-sousa)
-
-📧 [junia.sousa@gmail.com](mailto:junia.sousa@gmail.com)
-
----
-
-Sempre aberta a aprender novas tecnologias, compartilhar conhecimento e desenvolver soluções que gerem impacto.
