@@ -44,19 +44,12 @@
 
 ## 🚀 Projetos em destaque
 
-### 📊 Dados & IA
-
 | Projeto | Descrição | Stack |
 |:--|:--|:--|
+| [**Banco Elas: Sistema Antifraude**](https://github.com/JuniaBS/detector-fraudes-banco-elas) | Banco digital com API em Java/Spring que detecta golpes com machine learning e tem assistente virtual com IA generativa | Java, Spring Boot, Spring AI, Python, scikit-learn |
 | [**Análise de Turnover**](https://github.com/JuniaBS/turnover-analysis) | Fatores associados à saída de 1.470 colaboradores, com testes estatísticos, regressão logística e modelo preditivo de risco (AUC 0,81) | Python, Pandas, SciPy, scikit-learn |
-| [**Banco Elas: Sistema Antifraude**](https://github.com/JuniaBS/detector-fraudes-banco-elas) | Banco digital com API em Java/Spring que detecta golpes com machine learning e tem assistente virtual com IA | Java, Spring AI, Python, scikit-learn |
 | [**Análise de Detecção de Fraudes**](https://github.com/JuniaBS/analise-detector-fraudes-banco-elas) | Classificação supervisionada para identificar transações bancárias suspeitas | Python, scikit-learn, Jupyter |
 | [**HR AI Agent (RAG)**](https://github.com/JuniaBS/hr-ai-agent-rag) | Agente de IA para RH com Retrieval-Augmented Generation, integrado ao Telegram | RAG, Cohere Embeddings, MySQL, n8n |
-
-### ⚙️ Back-end & Cloud
-
-| Projeto | Descrição | Stack |
-|:--|:--|:--|
 | [**ElasTech Equipamentos**](https://github.com/JuniaBS/elastech-equipamentos) | Gestão de empréstimos de equipamentos corporativos, com API REST, autenticação JWT e testes; publicado no Render | Java, Spring Boot, JPA, React |
 | [**AWS Order Management**](https://github.com/JuniaBS/aws-order-management-system) | Gerenciamento de pedidos com processamento assíncrono e arquitetura orientada a eventos | API Gateway, Lambda, SQS, EventBridge, DynamoDB |
 
